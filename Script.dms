@@ -1,0 +1,5 @@
+macro
+	Space return "S"
+	W return "W"
+	S return "Say"
+	R return "R"

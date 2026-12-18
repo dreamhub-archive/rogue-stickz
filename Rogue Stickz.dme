@@ -1,0 +1,25 @@
+// DM Environment file for Rogue Stickz.dme.
+// All manual changes should be made outside the BEGIN_ and END_ blocks.
+// New source code should be placed in .dm files: choose File/New --> Code File.
+
+// BEGIN_INTERNALS
+/*
+FILE: Compact.dm
+*/
+// END_INTERNALS
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+// END_FILE_DIR
+
+// BEGIN_PREFERENCES
+// END_PREFERENCES
+
+// BEGIN_INCLUDE
+#include <lummoxjr\dmifonts\DmiFonts.dme>
+#include <deadron\texthandling\TextHandling.dme>
+#include "Arial7pt.dm"
+#include "Compact.dm"
+#include "Map.dmp"
+#include "Script.dms"
+// END_INCLUDE
+

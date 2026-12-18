@@ -1,0 +1,44 @@
+<style type="text/css">
+body {background: #DDDDDD; scrollbar-track-color: #AAAAAA; scrollbar-base-color: #DDDDDD;}
+.control {border: 4px solid #AAAAAA; width=100%; margin-bottom: 10px; text-align: center; background: #808080;}
+.control_key {border-bottom: 2px solid #AAAAAA; color: #FF0000; width=100%}
+.control_desc {color: #DDDDDD; height: 150px; overflow: auto;}
+.header {color: #00DD00; text-align: center;}
+.storyline {color: #AA0000;}
+</style>
+<div class='header'>Welcome to Rogue Stickz</div><br>
+<div class='control'>
+  <span class='control_key'>Storyline</span>
+  <p class='control_desc'>
+    <span class='storyline'>The land of the Stickz has been taken over, and all its occupants turned into mindless zombies. The remaining Stickz have been captured and will be changed into zombies the next day. You are one of these such Stickz and you have something none of the other Stickz have. No, not telekenisis, you have a eraser gun! First you erase the guards at your cell, and attempt to make a break for the exit. But as you make your escape, one of the guards whom you did not fully erase sounds the alarm. You must fight your way through the notebook, to find your fellow Stickz and stop the evil corruption of your land!</span>
+  </p>
+</div>
+<div class='header'>Controls</div><br>
+<div class='control'>
+  <span class='control_key'>Arrow keys</span>
+  <p class='control_desc'>Use the directional keys to move left, right or to jump. While in the air, you can perform a roll be moving left or right in the air. The pencil lines are dense, and you can walk on them. Brown vertical lines are ropes, and you can climb them by jumping up them. You can also slide down ropes by pressing the down arrow key. You can also roll from rope to rope by pressing left of right while on a rope.</p>
+</div>
+<div class='control'>
+  <span class='control_key'>Spacebar</span>
+  <p class='control_desc'>You have three weapons: an eraser gun that requires one ammo. You have a glue gun that can glue enemies to the ground and stop them from firing for a short period of time. It costs 10 ammo. You have a missile launcher that requires 15 ammo, but kills or damages everyone in an area you specify. Simply select the target area with your cursor and stand back. When you hear an explosion, it is safe. You have twenty ammo before you reload. Reloading takes five seconds, so be sure to dodge enemies that come your way, and you have unlimited ammo.</p>
+</div>
+<div class='control'>
+  <span class='control_key'>Click</span>
+  <p class='control_desc'>To replenish your health, simply click an inkwell. You can click on inkwells you cannot reach.</p>
+</div>
+<div class='control'>
+  <span class='control_key'>Pencil</span>
+  <p class='control_desc'>When you reach a pencil, walk into it. It will take you to the next page. A bell will ding to confirm.</p>
+</div>
+<div class='control'>
+  <span class='control_key'>R</span>
+  <p class='control_desc'>You can use the R button to reload.</p>
+</div>
+<div class='control'>
+  <span class='control_key'>W</span>
+  <p class='control_desc'>Use the "W" key to switch weapons.</p>
+</div>
+<div class='control'>
+  <span class='control_key'>Credits</span>
+  <p class='control_desc'>All code: Polaris8920<br>Icons: Chansey913<br>Sounds: Chansey913,Anim899</p>
+</div>
